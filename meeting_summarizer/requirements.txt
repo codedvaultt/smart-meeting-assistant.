@@ -1,0 +1,6 @@
+speechmatics-python
+pyaudio
+openai
+python-dotenv
+fastapi
+uvicorn[standard]
